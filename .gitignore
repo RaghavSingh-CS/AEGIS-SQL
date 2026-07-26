@@ -1,0 +1,17 @@
+# Dataset
+data/raw/
+
+# Trained models
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
